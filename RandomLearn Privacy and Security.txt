@@ -1,0 +1,41 @@
+Privacy Policy — RandomLearn
+Last updated: 10/23/2025
+RandomLearn (“we”, “our”, “us”) respects your privacy. This policy explains how we collect, use, and protect your data.
+1. Information We Collect
+Account info: Name, email, and password if you sign up.
+Usage data: Progress, lessons completed, and interaction logs (used only to improve learning accuracy).
+AI interactions: Any text you type during lessons may be analyzed by our AI models to generate responses or personalized content.
+Optional media: If you use voice features, your audio is processed temporarily to generate feedback.
+2. How We Use Your Data
+To personalize lessons, track your progress, and generate AI feedback.
+To improve the RandomLearn platform and its AI accuracy.
+To detect and fix bugs or misuse.
+Never for selling or advertising — we hate that as much as you do.
+3. Data Storage
+Your data is securely stored on encrypted servers. AI analysis may temporarily use third-party APIs (e.g., OpenAI or ElevenLabs) under strict terms. We only share data required to provide functionality.
+4. Your Rights
+You can delete your account and all associated data at any time.
+You may request a copy of your stored information by contacting us at kanedavidpersonal@gmail.com.
+5. Cookies
+We use basic cookies for login sessions and theme preferences. No tracking, ads, or creepy profiling.
+6. Children
+RandomLearn is designed for educational use. Users under 13 should use it under parental supervision.
+7. Updates
+We may update this policy occasionally. When we do, we’ll post the new version here with a clear date.
+Terms of Service — RandomLearn
+Effective date: [today’s date]
+Welcome to RandomLearn. By using our app, you agree to the following terms:
+1. Use of Service
+You agree to use RandomLearn only for lawful educational purposes. Don’t attempt to hack, copy, or misuse our AI systems.
+2. AI Content
+AI-generated lessons and explanations may contain small errors. RandomLearn provides educational tools, not professional linguistic advice.
+3. Intellectual Property
+All app code, design, and content belong to RandomLearn. You keep ownership of anything you create (e.g., notes or written exercises).
+4. Account Responsibilities
+Keep your password secure. We’re not responsible for unauthorized access if your credentials are shared.
+5. Termination
+We reserve the right to suspend accounts that abuse the system, spam the AI, or otherwise break these terms.
+6. Limitation of Liability
+We’re not liable for damages resulting from your use of the service, except as required by law. Basically, don’t sue us because the AI mispronounced “through.”
+7. Changes to Terms
+We can update these terms at any time. Continued use means you accept the changes.
